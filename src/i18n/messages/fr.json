@@ -1,0 +1,339 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "destinations": "Destinations",
+    "hotels": "Hôtels",
+    "experiences": "Expériences",
+    "offers": "Offres",
+    "mice": "Réunions & Événements",
+    "loyalty": "Programme Fidélité",
+    "magazine": "Magazine",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Avantages directs · concierge · privilèges VIP",
+    "title": "Votre Séjour | Déjà Préparé",
+    "subtitle": "Réservez directement et laissez notre équipe orchestrer la chambre, l'arrivée, la table et les attentions qui rendent le séjour inoubliable.",
+    "cta": "Composer mon séjour VIP",
+    "cta_explore": "Voir les hôtels signature",
+    "image_alt": "Visuel hero {city}",
+    "preview_alt": "Aperçu cinématique {hotel}",
+    "info": {
+      "aria": "Informations clés {hotel}",
+      "metric_label": "Chiffre signature",
+      "scene_label": "Univers",
+      "highlight": "Sélection Mogador · {city}"
+    },
+    "controls": {
+      "show": "Afficher {hotel}",
+      "play": "Lire le carousel du hero",
+      "pause": "Mettre en pause le carousel du hero"
+    },
+    "slides": {
+      "menara": {
+        "city": "Marrakech",
+        "hotel": "Grand Mogador Menara",
+        "tagline": "Avenue Mohammed VI · 244 chambres & suites",
+        "promise": "Architecture marocaine traditionnelle, deux piscines, spa et services affaires au cœur de Marrakech.",
+        "scene": "Resort urbain",
+        "stat": "244",
+        "statLabel": "chambres & suites",
+        "proof": {
+          "one": "Réservation officielle",
+          "two": "Spa & piscines",
+          "three": "Avenue Mohammed VI"
+        }
+      },
+      "tanger": {
+        "city": "Tanger",
+        "hotel": "Grand Mogador Sea View",
+        "tagline": "Baie de Tanger · accès plage · 81 chambres",
+        "promise": "Vues mer et montagne, accès direct à la plage, spa, fitness et salles de réunion.",
+        "scene": "Front de mer",
+        "stat": "81",
+        "statLabel": "chambres",
+        "proof": {
+          "one": "Accès direct plage",
+          "two": "Vues mer & montagne",
+          "three": "3 salles de réunion"
+        }
+      },
+      "agdal": {
+        "city": "Marrakech",
+        "hotel": "Grand Mogador Agdal",
+        "tagline": "Centre de congrès 6000 m² · amphithéâtre 1600 places",
+        "promise": "Une adresse emblématique pour congrès, galas, événements privés et escapades urbaines.",
+        "scene": "Palais des congrès",
+        "stat": "6000",
+        "statLabel": "m² de congrès",
+        "proof": {
+          "one": "Amphithéâtre 1600 places",
+          "two": "18 salles modulables",
+          "three": "11 halls d'exposition"
+        }
+      }
+    }
+  },
+  "segmentation": {
+    "eyebrow": "Expériences",
+    "title": "Choisissez l'émotion du séjour",
+    "subtitle": "Famille, romance ou affaires : chaque parcours met en avant les bénéfices, les attentions et les raisons de réserver maintenant.",
+    "family": {
+      "title": "Familles",
+      "description": "Kids club, suites adaptées, rythme flexible et attentions pour voyager sans charge mentale.",
+      "cta": "Voir nos offres"
+    },
+    "couple": {
+      "title": "Couples",
+      "description": "Dîner, spa, chambre préparée et surprises discrètes pour créer un souvenir à deux.",
+      "cta": "Découvrir les escapades"
+    },
+    "business": {
+      "title": "Affaires",
+      "description": "Salles, pauses, hébergement et coordination pour des événements fluides et premium.",
+      "cta": "Explorer les événements"
+    }
+  },
+  "destinations": {
+    "eyebrow": "Destinations",
+    "title": "Nos Destinations",
+    "subtitle": "Deux villes d'exception, une même promesse d'excellence",
+    "marrakech": {
+      "title": "Marrakech",
+      "description": "La ville ocre, entre tradition et modernité",
+      "cta": "Découvrir Marrakech",
+      "hotels": "hôtels"
+    },
+    "tanger": {
+      "title": "Tanger",
+      "description": "La perle du détroit, où la mer rencontre le luxe",
+      "cta": "Découvrir Tanger",
+      "hotels": "hôtels"
+    },
+    "agadir": {
+      "title": "Agadir",
+      "description": "L'énergie atlantique, entre plage, golf et douceur balnéaire",
+      "cta": "Découvrir Agadir",
+      "hotels": "hôtels"
+    }
+  },
+  "hotels": {
+    "title": "Nos Hôtels",
+    "subtitle": "Chaque établissement raconte une histoire unique d'hospitalité et de raffinement",
+    "amenities": "Équipements",
+    "rooms": "Chambres & Suites",
+    "dining": "Restauration",
+    "spa": "Spa & Bien-être",
+    "gallery": "Galerie",
+    "services": "Services",
+    "cta": "Réserver votre séjour",
+    "cta_details": "Voir l'hôtel",
+    "rating": "étoiles",
+    "services_desc": "Des services exclusifs conçus pour rendre chaque instant de votre séjour exceptionnel."
+  },
+  "experiences": {
+    "eyebrow": "Sélection",
+    "title": "Expériences",
+    "subtitle": "Vivez des moments uniques qui transformeront votre séjour en souvenirs inoubliables",
+    "wellness": {
+      "title": "Bien-être",
+      "description": "Des soins inspirés des rituels ancestraux marocains pour une détente absolue"
+    },
+    "gastronomy": {
+      "title": "Gastronomie",
+      "description": "Un voyage culinaire à travers les saveurs du Maroc et d'ailleurs"
+    },
+    "leisure": {
+      "title": "Loisirs",
+      "description": "Golf, tennis, excursions : des activités pour tous les goûts"
+    },
+    "local": {
+      "title": "Expériences locales",
+      "description": "Plongez au cœur de la culture marocaine avec des expériences authentiques"
+    }
+  },
+  "offers": {
+    "eyebrow": "Exclusives",
+    "title": "Offres Exclusives",
+    "subtitle": "Meilleur tarif direct, avantages inclus et expériences prêtes à vivre : moins d'hésitation, plus de valeur.",
+    "cta": "Profiter de l'offre",
+    "valid_until": "Valable jusqu'au",
+    "limited": "Offre limitée",
+    "popular": "Populaire",
+    "direct_advantage": "Réservation directe : meilleur prix garanti",
+    "all_offers": "Voir toutes les offres"
+  },
+  "testimonials": {
+    "eyebrow": "Témoignages",
+    "title": "Ce que disent nos hôtes",
+    "subtitle": "La satisfaction de nos clients est notre plus belle récompense"
+  },
+  "mice": {
+    "title": "Réunions & Événements",
+    "subtitle": "Des espaces d'exception pour vos séminaires, conférences et réceptions",
+    "description": "Avec des installations modernes et un service sur mesure, Mogador Hotels & Resorts est le partenaire idéal pour vos événements professionnels.",
+    "spaces": "Nos Espaces",
+    "capacity": "Capacités",
+    "events": "Types d'Événements",
+    "seminars": "Séminaires",
+    "conferences": "Conférences",
+    "galas": "Soirées de Gala",
+    "weddings": "Mariages & Réceptions",
+    "contact_title": "Demande de devis",
+    "contact_description": "Parlez-nous de votre projet et nous vous répondrons sous 24h",
+    "form_name": "Nom complet",
+    "form_email": "Email professionnel",
+    "form_phone": "Téléphone",
+    "form_event": "Type d'événement",
+    "form_guests": "Nombre d'invités",
+    "form_message": "Votre message",
+    "form_submit": "Envoyer la demande",
+    "form_placeholder_event": "Sélectionnez un type d'événement",
+    "form_placeholder_guests": "Nombre estimé d'invités"
+  },
+  "magazine": {
+    "title": "Magazine",
+    "subtitle": "Inspirations, guides et actualités pour voyager autrement",
+    "read_more": "Lire l'article",
+    "category": "Catégorie"
+  },
+  "loyalty": {
+    "title": "Programme Fidélité",
+    "subtitle": "Rejoignez Mogador Privilege et bénéficiez d'avantages exclusifs",
+    "description": "Chaque séjour vous rapproche d'avantages toujours plus prestigieux. Accumulez des points, débloquez des surclassements et vivez des expériences uniques.",
+    "tiers": {
+      "bronze": { "name": "Bronze", "description": "Bienvenue dans le club", "benefits": "Accès à l'espace membre, Newsletter exclusive, Offres early bird" },
+      "silver": { "name": "Argent", "description": "L'excellence récompensée", "benefits": "Surclassement de bienvenue, Petit-déjeuner offert, Départ tardif" },
+      "gold": { "name": "Or", "description": "Le privilège suprême", "benefits": "Suite garantie, Concierge dédié, Accès lounge VIP, Cadeau de bienvenue" }
+    },
+    "cta": "Rejoindre Mogador Privilege",
+    "already_member": "Déjà membre ?",
+    "login": "Se connecter",
+    "benefit_1": "Accès prioritaire aux offres exclusives",
+    "benefit_2": "Accumulation de points sur tous les séjours",
+    "benefit_3": "Newsletters personnalisées et avant-premières",
+    "benefit_4": "Départ tardif et enregistrement anticipé"
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Nous sommes à votre écoute pour rendre votre séjour parfait",
+    "form_title": "Envoyez-nous un message",
+    "form_name": "Nom",
+    "form_email": "Email",
+    "form_phone": "Téléphone",
+    "form_subject": "Sujet",
+    "form_message": "Message",
+    "form_submit": "Envoyer",
+    "info_title": "Nos coordonnées",
+    "address": "Adresse",
+    "address_detail": "Hassan II street, Marrakech, Morocco",
+    "phone": "Téléphone",
+    "phone_detail": "+212 530 530 530",
+    "email": "Email",
+    "email_detail": "reservations@mogador-hotels.com",
+    "social": "Suivez-nous"
+  },
+  "footer": {
+    "description": "Mogador Hotels & Resorts incarne un art de vivre marocain entre hospitalité, traditions et excellence.",
+    "quick_links": "Liens rapides",
+    "hotels_title": "Nos Hôtels",
+    "contact_title": "Contact",
+    "newsletter": "Newsletter",
+    "newsletter_placeholder": "Votre adresse email",
+    "newsletter_cta": "S'abonner",
+    "newsletter_success": "Merci de votre inscription !",
+    "home": "Accueil",
+    "experiences": "Expériences",
+    "offers": "Offres",
+    "mice": "Réunions & Événements",
+    "magazine": "Magazine",
+    "contact": "Contact",
+    "address_detail": "Hassan II street, Marrakech, Morocco",
+    "rights": "Tous droits réservés.",
+    "legal": "Mentions légales",
+    "privacy": "Politique de confidentialité",
+    "cookies": "Gestion des cookies"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "close": "Fermer",
+    "menu": "Menu",
+    "language": "Langue",
+    "book_now": "Réserver maintenant",
+    "see_more": "Voir plus",
+    "learn_more": "En savoir plus",
+    "back": "Retour",
+    "next": "Suivant",
+    "prev": "Précédent",
+    "read_more": "Lire la suite",
+    "phone": "Téléphone",
+    "email": "Email",
+    "address": "Adresse"
+  },
+  "destination": {
+    "hotels_plural": "hôtels",
+    "hotels_singular": "hôtel",
+    "marrakech": {
+      "highlight_1": "Médina et souks authentiques",
+      "highlight_2": "Scène gastronomique exceptionnelle",
+      "highlight_3": "Riche patrimoine culturel et artistique"
+    },
+    "tanger": {
+      "highlight_1": "Vues imprenables sur la Méditerranée",
+      "highlight_2": "Mélange unique de cultures",
+      "highlight_3": "Capitale des artistes depuis les années 1950"
+    },
+    "agadir": {
+      "highlight_1": "Plage à quelques pas et terrasses océanes",
+      "highlight_2": "Accès aux golfs et excursions côtières",
+      "highlight_3": "Atmosphère solaire pour séjours famille et détente"
+    }
+  },
+  "experience": {
+    "wellness_1": "Hammam marocain et rituels de massage traditionnels",
+    "wellness_2": "Programmes de bien-être personnalisés",
+    "wellness_3": "Installations de spa à la pointe de la technologie",
+    "gastronomy_1": "Restaurants étoilés Michelin",
+    "gastronomy_2": "Cours de cuisine avec des chefs renommés",
+    "gastronomy_3": "Dégustations de vin et de gastronomie",
+    "leisure_1": "Terrains de golf avec vues panoramiques",
+    "leisure_2": "Sports nautiques et excursions guidées",
+    "leisure_3": "Terrains de tennis et centres de fitness",
+    "local_1": "Visites guidées des médinas historiques",
+    "local_2": "Visites d'ateliers d'artisans",
+    "local_3": "Excursions dans le désert et les montagnes de l'Atlas"
+  },
+  "offer": {
+    "early_bird_1": "Meilleur tarif garanti",
+    "early_bird_2": "Annulation gratuite jusqu'à 48h",
+    "early_bird_3": "Boisson de bienvenue offerte",
+    "romantic_1": "Dîner aux chandelles inclus",
+    "romantic_2": "Soin spa en couple",
+    "romantic_3": "Champagne et roses dans la chambre",
+    "family_1": "Séjour gratuit pour les enfants de moins de 12 ans",
+    "family_2": "Club enfants et activités familiales",
+    "family_3": "Surclassement en suite familiale offert"
+  },
+  "hotel": {
+    "room_standard": "Chambre Standard",
+    "room_standard_desc": "Une chambre élégante alliant confort et raffinement.",
+    "room_deluxe": "Chambre Deluxe",
+    "room_deluxe_desc": "Plus spacieuse avec des équipements premium.",
+    "room_suite": "Suite",
+    "room_suite_desc": "Un espace de vie exceptionnel avec service personnalisé."
+  },
+  "stats": {
+    "eyebrow": "En chiffres",
+    "title": "Un héritage d'hospitalité marocaine",
+    "hotels": "Hôtels",
+    "rooms": "Chambres",
+    "beds": "Lits",
+    "meeting_rooms": "Salles de réunion"
+  },
+  "home": {
+    "cta_final_title": "Votre séjour peut être préparé aujourd'hui.",
+    "cta_final_subtitle": "Réservez en direct pour obtenir le meilleur tarif, des attentions exclusives et une équipe qui prépare chaque détail avant votre arrivée.",
+    "cta_final_button": "Demander mes avantages directs"
+  }
+}

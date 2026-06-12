@@ -1,0 +1,229 @@
+{
+  "nav": {
+    "home": "Home",
+    "destinations": "Destinations",
+    "hotels": "Hotels",
+    "experiences": "Experiences",
+    "offers": "Offers",
+    "mice": "Meetings & Events",
+    "loyalty": "Loyalty Program",
+    "magazine": "Magazine",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Direct benefits · concierge · VIP privileges",
+    "title": "Your Stay | Already Prepared",
+    "subtitle": "Book direct and let our team orchestrate the room, arrival, table and attentions that make the stay unforgettable.",
+    "cta": "Design my VIP stay",
+    "cta_explore": "View signature hotels",
+    "image_alt": "{city} hero visual",
+    "preview_alt": "{hotel} cinematic preview",
+    "info": {
+      "aria": "{hotel} key details",
+      "metric_label": "Signature scale",
+      "scene_label": "Now revealing",
+      "highlight": "{city} collection highlight"
+    },
+    "controls": {
+      "show": "Show {hotel}",
+      "play": "Play hero carousel",
+      "pause": "Pause hero carousel"
+    },
+    "slides": {
+      "menara": {
+        "city": "Marrakech",
+        "hotel": "Grand Mogador Menara",
+        "tagline": "Avenue Mohammed VI · 244 rooms & suites",
+        "promise": "Traditional Moroccan architecture, two pools, spa and business services in central Marrakech.",
+        "scene": "City resort",
+        "stat": "244",
+        "statLabel": "rooms & suites",
+        "proof": {
+          "one": "Official booking",
+          "two": "Spa & pools",
+          "three": "Mohammed VI Avenue"
+        }
+      },
+      "tanger": {
+        "city": "Tangier",
+        "hotel": "Grand Mogador Sea View",
+        "tagline": "Bay of Tangier · beach access · 81 rooms",
+        "promise": "Sea and mountain views, direct beach access, spa, fitness and meeting rooms.",
+        "scene": "Sea front",
+        "stat": "81",
+        "statLabel": "guestrooms",
+        "proof": {
+          "one": "Direct beach access",
+          "two": "Sea & mountain views",
+          "three": "3 meeting rooms"
+        }
+      },
+      "agdal": {
+        "city": "Marrakech",
+        "hotel": "Grand Mogador Agdal",
+        "tagline": "6000 sqm congress centre · 1600-seat amphitheatre",
+        "promise": "A landmark MICE destination for congresses, galas, private events and city escapes.",
+        "scene": "MICE palace",
+        "stat": "6000",
+        "statLabel": "sqm congress centre",
+        "proof": {
+          "one": "1600-seat amphitheatre",
+          "two": "18 breakout rooms",
+          "three": "11 exhibition halls"
+        }
+      }
+    }
+  },
+  "segmentation": {
+    "eyebrow": "Experiences",
+    "title": "Choose the emotion of the stay",
+    "subtitle": "Family, romance or business: each path highlights the benefits, attentions and reasons to book now.",
+    "family": { "title": "Families", "description": "Kids club, adapted suites, flexible rhythm and attentions for effortless travel.", "cta": "View family offers" },
+    "couple": { "title": "Couples", "description": "Dinner, spa, prepared room and discreet surprises to create a memory for two.", "cta": "Discover escapes" },
+    "business": { "title": "Business", "description": "Rooms, breaks, accommodation and coordination for fluid premium events.", "cta": "Explore MICE" }
+  },
+  "destinations": {
+    "eyebrow": "Destinations",
+    "title": "Our Destinations",
+    "subtitle": "Two exceptional cities, the same promise of excellence",
+    "marrakech": { "title": "Marrakech", "description": "The ochre city, between tradition and modernity", "cta": "Discover Marrakech", "hotels": "hotels" },
+    "tanger": { "title": "Tangier", "description": "The pearl of the strait, where the sea meets luxury", "cta": "Discover Tangier", "hotels": "hotels" },
+    "agadir": { "title": "Agadir", "description": "Atlantic energy, beach living and effortless coastal luxury", "cta": "Discover Agadir", "hotels": "hotels" }
+  },
+  "hotels": {
+    "title": "Our Hotels",
+    "subtitle": "Each establishment tells a unique story of hospitality and refinement",
+    "amenities": "Amenities", "rooms": "Rooms & Suites", "dining": "Dining", "spa": "Spa & Wellness", "gallery": "Gallery", "services": "Services",
+    "cta": "Book your stay", "cta_details": "View hotel", "rating": "stars", "services_desc": "Exclusive services designed to make every moment of your stay exceptional."
+  },
+  "experiences": {
+    "eyebrow": "Curated",
+    "title": "Experiences",
+    "subtitle": "Live unique moments that will transform your stay into unforgettable memories",
+    "wellness": { "title": "Spa & Wellness", "description": "Treatments inspired by ancient Moroccan rituals for absolute relaxation. Enjoy traditional hammams, argan oil massages, and Thalasso treatments in our luxury wellness centers." },
+    "gastronomy": { "title": "Refined Gastronomy", "description": "A culinary journey through the flavors of Morocco and beyond. Savor creative dishes signed by our starred chefs in our panoramic restaurants." },
+    "leisure": { "title": "Sports Activities", "description": "Golf on 18-hole courses, tennis, aquagym, guided hikes: activities for every taste in exceptional settings." },
+    "local": { "title": "Moroccan Culture", "description": "Dive into the heart of Moroccan culture with authentic experiences: cooking classes, guided tours of souks, hikes in the Atlas." },
+    "detente-plage": { "title": "Beach & Pool", "description": "Relax on our private beaches or infinity pools overlooking the sea. 24/7 beach service and premium lounge chairs." },
+    "evenements": { "title": "Prestige Events", "description": "Host unforgettable events in our prestigious spaces: weddings, cocktails, international conferences in sumptuous settings." },
+    "enfants": { "title": "Premium Kids Club", "description": "A dedicated space for children with qualified animators, educational games and creative activities. 24/7 childcare service for more peace of mind." },
+    "excursions": { "title": "Guided Excursions", "description": "Discover the region's treasures with our exclusive guided excursions: hot air balloons, Ouzoud waterfalls, Marrakech souks, and imperial cities." }
+  },
+  "offers": {
+    "eyebrow": "Exclusives",
+    "title": "Exclusive Offers",
+    "subtitle": "Best direct rate, included benefits and ready-to-live experiences: less hesitation, more value.",
+    "cta": "Get the offer", "valid_until": "Valid until", "limited": "Limited offer",
+    "popular": "Popular",
+    "direct_advantage": "Book direct: best price guaranteed",
+    "all_offers": "View all offers"
+  },
+  "testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "What Our Guests Say",
+    "subtitle": "Our guests' satisfaction is our greatest reward"
+  },
+  "mice": {
+    "title": "Meetings & Events",
+    "subtitle": "Exceptional spaces for your seminars, conferences and receptions",
+    "description": "With modern facilities and tailor-made service, Mogador Hotels & Resorts is the ideal partner for your professional events.",
+    "spaces": "Our Spaces", "capacity": "Capacities", "events": "Event Types",
+    "seminars": "Seminars", "conferences": "Conferences", "galas": "Gala Dinners", "weddings": "Weddings & Receptions",
+    "contact_title": "Request a Quote", "contact_description": "Tell us about your project and we'll get back to you within 24 hours",
+    "form_name": "Full Name", "form_email": "Professional Email", "form_phone": "Phone",
+    "form_event": "Event Type", "form_guests": "Number of Guests", "form_message": "Your Message", "form_submit": "Send Request",
+    "form_placeholder_event": "Select an event type", "form_placeholder_guests": "Estimated number of guests"
+  },
+  "magazine": {
+    "title": "Magazine",
+    "subtitle": "Inspiration, guides and news for traveling differently",
+    "read_more": "Read article", "category": "Category"
+  },
+  "loyalty": {
+    "title": "Loyalty Program",
+    "subtitle": "Join Mogador Privilege and enjoy exclusive benefits",
+    "description": "Each stay brings you closer to ever more prestigious benefits.",
+    "tiers": {
+      "bronze": { "name": "Bronze", "description": "Welcome to the club", "benefits": "Member area access, Exclusive newsletter, Early bird offers" },
+      "silver": { "name": "Silver", "description": "Excellence rewarded", "benefits": "Welcome upgrade, Complimentary breakfast, Late checkout" },
+      "gold": { "name": "Gold", "description": "The ultimate privilege", "benefits": "Guaranteed suite, Dedicated concierge, VIP lounge access, Welcome gift" }
+    },
+    "cta": "Join Mogador Privilege", "already_member": "Already a member?",     "login": "Sign in",
+    "benefit_1": "Priority access to exclusive offers",
+    "benefit_2": "Points accumulation on all stays",
+    "benefit_3": "Personalized newsletters and previews",
+    "benefit_4": "Late checkout and early check-in"
+  },
+  "contact": {
+    "title": "Contact", "subtitle": "We are here to make your stay perfect",
+    "form_title": "Send us a message", "form_name": "Name", "form_email": "Email", "form_phone": "Phone", "form_subject": "Subject", "form_message": "Message", "form_submit": "Send",
+    "info_title": "Our Contact Information", "address": "Address", "address_detail": "Hassan II street, Marrakech, Morocco",
+    "phone": "Phone", "phone_detail": "+212 530 530 530", "email": "Email", "email_detail": "reservations@mogador-hotels.com", "social": "Follow us"
+  },
+  "footer": {
+    "description": "Mogador Hotels & Resorts embodies a Moroccan lifestyle of hospitality, tradition and excellence.",
+    "quick_links": "Quick Links", "hotels_title": "Our Hotels", "contact_title": "Contact",
+    "newsletter": "Newsletter", "newsletter_placeholder": "Your email address", "newsletter_cta": "Subscribe", "newsletter_success": "Thank you for subscribing!",
+    "home": "Home", "experiences": "Experiences", "offers": "Offers", "mice": "Meetings & Events", "magazine": "Magazine", "contact": "Contact",
+    "address_detail": "Hassan II street, Marrakech, Morocco",
+    "rights": "All rights reserved.", "legal": "Legal Notice", "privacy": "Privacy Policy", "cookies": "Cookie Management"
+  },
+  "common": {
+    "loading": "Loading...", "error": "An error occurred", "close": "Close", "menu": "Menu", "language": "Language",
+    "book_now": "Book Now", "see_more": "See More", "learn_more": "Learn More", "back": "Back", "next": "Next", "prev": "Previous",
+    "read_more": "Read More", "phone": "Phone", "email": "Email", "address": "Address"
+  },
+  "destination": { "hotels_plural": "hotels", "hotels_singular": "hotel",
+    "marrakech": {
+      "highlight_1": "Authentic medina and souks",
+      "highlight_2": "Exceptional gastronomic scene",
+      "highlight_3": "Rich cultural and artistic heritage"
+    },
+    "tanger": {
+      "highlight_1": "Breathtaking Mediterranean views",
+      "highlight_2": "Unique blend of cultures",
+      "highlight_3": "Artists' capital since the 1950s"
+    },
+    "agadir": {
+      "highlight_1": "Beach terraces steps from the ocean",
+      "highlight_2": "Golf access and curated coastal excursions",
+      "highlight_3": "Sunlit stays for families and slow retreats"
+    }
+  },
+  "experience": {
+    "wellness_1": "Moroccan hammam and traditional massage rituals",
+    "wellness_2": "Personalized wellness programs",
+    "wellness_3": "State-of-the-art spa facilities",
+    "gastronomy_1": "Michelin-starred restaurants",
+    "gastronomy_2": "Cooking classes with renowned chefs",
+    "gastronomy_3": "Wine and gastronomy tastings",
+    "leisure_1": "Golf courses with panoramic views",
+    "leisure_2": "Water sports and guided excursions",
+    "leisure_3": "Tennis courts and fitness centers",
+    "local_1": "Guided tours of historic medinas",
+    "local_2": "Artisan workshop visits",
+    "local_3": "Desert excursions and atlas mountains"
+  },
+  "offer": {
+    "early_bird_1": "Best rate guaranteed",
+    "early_bird_2": "Free cancellation up to 48h",
+    "early_bird_3": "Welcome drink offered",
+    "romantic_1": "Candlelit dinner included",
+    "romantic_2": "Couple spa treatment",
+    "romantic_3": "Champagne and roses in room",
+    "family_1": "Free stay for children under 12",
+    "family_2": "Kids club and family activities",
+    "family_3": "Family suite upgrade offered"
+  },
+  "hotel": {
+    "room_standard": "Standard Room", "room_standard_desc": "Elegant room combining comfort and refinement.",
+    "room_deluxe": "Deluxe Room", "room_deluxe_desc": "More spacious with premium amenities.",
+    "room_suite": "Suite", "room_suite_desc": "An exceptional living space with personalized service."
+  },
+  "stats": { "eyebrow": "By the numbers", "title": "A legacy of Moroccan hospitality", "hotels": "Hotels", "rooms": "Rooms", "beds": "Beds", "meeting_rooms": "Meeting rooms" },
+  "home": {
+    "cta_final_title": "Your stay can be prepared today.",
+    "cta_final_subtitle": "Book direct for the best rate, exclusive attentions and a team that prepares every detail before you arrive.",
+    "cta_final_button": "Request my direct benefits"
+  }
+}
